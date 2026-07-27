@@ -1,18 +1,18 @@
 [config.site]
-title = "navfolio"
-description = "A personal navigation portfolio starter built with Astro."
-pageTitle = "navfolio | Digital Publication Space"
-pageDescription = "A calm AI-native personal publication space for notes, links, and writing."
-url = "https://astro.navfolio.site"
-repository = "https://github.com/dodolalorc/astro-navfolio"
-footerNote = "Released as an open-source starter."
+title = "Davin's Blog"
+description = "Davin Zhang's personal Homepage & Blog."
+pageTitle = "DavinZhang | Tech Blog"
+pageDescription = "An AI-native personal publication space for notes, links, and writing."
+url = "https://https://davinzhang.github.io"
+repository = "https://github.com/DavinZhang/DavinZhang.github.io"
+footerNote = "To Be a Tech Geek."
 
 [config.theme]
 # 可用色盘：
 # green-soft, green-vivid, rose-soft, pink-soft, purple-soft, blue-soft, orange-soft, brown-soft
 palette = "green-soft"
 # 原生 UI 语言。可用值：en、zh-CN、zh-TW。未知值会回退到 en。
-lang = "en"
+lang = "zh-CN"
 
 [config.fonts]
 # 英文与代码感 UI 字体
@@ -118,12 +118,12 @@ pageview = true
 comment = true
 
 [config.profile]
-name = "navfolio"
-handle = "@navfolio"
-role = "A Cat Developer"
-email = "hello@navfolio.site"
-website = "https://astro.navfolio.site/"
-github = "https://github.com/dodolalorc/astro-navfolio"
+name = "Davin Zhang"
+handle = "@DavinZhang"
+role = "AI & LLM & Cloud Architect"
+email = "zhangyepeng@baidu.com"
+website = "https://davinzhang.github.io/"
+github = "https://github.com/DavinZhang"
 avatar = "/images/logo-thin.webp"
 
 [[config.topNav.links]]
@@ -154,21 +154,18 @@ href = "/about"
 
 [config.home.quote]
 text = [
-  "Navigate your world,",
-  "Showcase your story,",
-  "and keep everything in one place.",
+  "Build things",
+  "write things down,",
+  "and keep learning.",
 ]
 
 [config.home.intro]
-title = "here is navfolio"
-name = "navfolio"
+title = "This is "
+name = "Davin Zhang"
 body = [
-  "The name combines \"Navigation\" and \"Portfolio\".",
-  "Navfolio prioritizes lightweight organization, seamless reading, and developer-friendly aesthetics.",
-  "It’s less a resume than a personal OS for your ideas, projects, notes, and online presence.",
-  "这个名字融合了“导航”与“作品集”。",
-  "Navfolio 专注于轻量级组织、流畅的阅读体验，以及对开发者友好的美学设计。",
-  "它不像一份简历，更像是一个属于你自己的个人操作系统——承载想法、项目、笔记与网络足迹。",
+    "一名专注于AI技术的架构师",
+    "这里记录我的技术实践、开源项目和持续思考",
+    "希望这些内容不仅能帮助自己，也能给其他开发者带来帮助",
 ]
 
 [config.home.latest]
@@ -186,10 +183,10 @@ subtitle = "Selected work and case studies"
 href = "https://astro.navfolio.site/"
 
 [[config.home.navigation]]
-icon = "pen"
-title = "Blog"
-subtitle = "Essays, notes, and field reports"
-href = "/blog"
+icon = "Github"
+title = "Open source"
+subtitle = "Code, experiments, and tools"
+href = "https://github.com/DavinZhang"
 
 [[config.home.navigation]]
 icon = "briefcase"
@@ -206,13 +203,13 @@ href = "https://github.com/dodolalorc/astro-navfolio"
 [[config.home.links]]
 label = "GitHub"
 icon = "github"
-tooltip = "https://github.com/dodolalorc/astro-navfolio"
+tooltip = "https://github.com/DavinZhang"
 copy = false
 
 [[config.home.links]]
 label = "LinkedIn"
 icon = "linkedin"
-tooltip = "https://www.linkedin.com/"
+tooltip = "https://www.linkedin.com/in/davin-zhang-432a6615a"
 copy = false
 
 [[config.home.links]]
@@ -230,43 +227,31 @@ copy = false
 [[config.home.links]]
 label = "Email"
 icon = "mail"
-tooltip = "hello@navfolio.site"
+tooltip = "zhangyepengmx@gmail.com"
 copy = true
 
 [[config.home.links]]
 label = "QQ"
 icon = "qq"
-tooltip = "123456789"
+tooltip = "270438952"
 copy = true
 
 [[config.home.links]]
 label = "WeChat"
 icon = "wechat"
-tooltip = "navfolio"
+tooltip = "zhangyepengmx"
 copy = true
-
-[[config.home.links]]
-label = "Weibo"
-icon = "weibo"
-tooltip = "https://weibo.com/"
-copy = false
 
 [[config.home.links]]
 label = "Xiaohongshu"
 icon = "xiaohongshu"
-tooltip = "https://www.xiaohongshu.com/"
-copy = false
-
-[[config.home.links]]
-label = "Zhihu"
-icon = "zhihu"
-tooltip = "https://www.zhihu.com/"
+tooltip = "https://xhslink.cn/m/2AotsFXFVs1"
 copy = false
 
 [[config.home.links]]
 label = "Bilibili"
 icon = "bilibili"
-tooltip = "https://www.bilibili.com/"
+tooltip = "https://b23.tv/9kfSH2B"
 copy = false
 
 [[config.home.doing]]
